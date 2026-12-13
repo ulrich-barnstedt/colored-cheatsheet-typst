@@ -1,11 +1,8 @@
-#import "@preview/datify:1.3.0"
-#import "layout.typ"
-#import "sections.typ"
+#import "cheatsheet.typ" as cs
 
-#show: layout.cols_with_separator.with(4)
-#show: layout.compact_content
-#show: sections.auto_color_headers
-// #show strong: sections.colored_emphasize
+#show: cs.layout.cols_with_separator.with(4)
+#show: cs.layout.compact_content
+#show: cs.sections.auto_color_headers
 
 #set page(flipped: true)
 #set text(
@@ -13,26 +10,11 @@
   size: 8pt
 )
 
-#let chapter(name) = {
-    import (name + ".typ") as content
-    return content
-}
+#cs.u.header("AnaFI 26-27 CS", "Ulrich Barnstedt")
 
-// -----------------------------------------
+// if done before header, will also color that
+#show strong: cs.sections.colored_emphasize
 
-
-*AnaFI 26-27 CS* #sym.dash Ulrich Barnstedt 
-#h(1fr)
-#text(
-    fill: gray,
-    datify.custom-date-format(datetime.today(), pattern: "short", lang: "de")
-)
-
-
-#chapter("1_mengen")
-
-#chapter("2_reelle_zahlen_und_vektoren")
-
-#chapter("3_folgen")
-
+// helper for imports
+#cs.u.chapter("example_chapter")
 
