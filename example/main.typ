@@ -12,18 +12,15 @@ takes the following parameters (with defaults):
 #show: cs.layout.compact_content
 // automatically color sections headers
 #show: cs.sections.auto_color_headers
-
-// example document layout
-#set page(flipped: true)
-#set text(
-  font: "Latin Modern Sans",
-  size: 8pt
-)
+// shorthand for landscape + 8pt Latin Modern Sans
+// produces relatively readable cheatsheets
+#show: cs.util.default_pagestyle
 
 // renders a header at the beginning
 #cs.util.header("Example Subject", "Ulrich Barnstedt")
 
 // if done before header, will also color that
+// use the section color to underline all bold text
 #show strong: cs.sections.colored_emphasize
 
 // add a sub-chapter

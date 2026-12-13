@@ -9,3 +9,13 @@
     )
 ]
 
+#let default_pagestyle(body) = {
+    set page(flipped: true)
+    set text(
+      font: "Latin Modern Sans",
+      size: 8pt
+    )
+
+    body
+}
+
