@@ -1,0 +1,5 @@
+[package]
+name = "typst-cheatsheet"
+version = "1.0.0"
+entrypoint = "src/cheatsheet.typ"
+

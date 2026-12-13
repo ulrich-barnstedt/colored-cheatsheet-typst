@@ -9,8 +9,3 @@
     )
 ]
 
-#let chapter(name) = {
-    import (name + ".typ") as content
-    return content
-}
-
