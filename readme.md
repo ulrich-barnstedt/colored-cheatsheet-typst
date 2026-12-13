@@ -1,4 +1,4 @@
-## cheatsheet-typst
+## `colored-cheatsheet`
 
 Typst module for creating cheatsheets, with some formatting tweaks and automatic coloring.
 

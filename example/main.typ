@@ -1,4 +1,4 @@
-#import "@local/typst-cheatsheet:1.0.0" as cs
+#import "@local/colored-cheatsheet:1.0.0" as cs
 
 /* 4 column layout
 takes the following parameters (with defaults):
