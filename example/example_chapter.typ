@@ -10,6 +10,8 @@ This contains some content
 
 #lorem(20)
 
+#highlight[Some highlighted text:]
+
 $a + b = c$
 $ integral_1^2 x $
 

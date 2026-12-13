@@ -108,3 +108,15 @@
     )
 }
 
+#let colored_highlight(it) = context {
+    let theme = get_theme(
+        header_counter.get().first()
+    )
+
+    box(
+        fill: theme.bg,
+        inset: 0.2em,
+        it.body
+    )
+}
+

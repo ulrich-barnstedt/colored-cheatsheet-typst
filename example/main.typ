@@ -16,6 +16,11 @@ takes the following parameters (with defaults):
 // produces relatively readable cheatsheets
 #show: cs.util.default_pagestyle
 
+// use section colors for highlights
+// will break the normal highlight, and while it does work for math, does not scale properly
+// see: https://github.com/typst/typst/issues/2200
+#show highlight: cs.sections.colored_highlight
+
 // renders a header at the beginning
 #cs.util.header("Example Subject", "Ulrich Barnstedt")
 
